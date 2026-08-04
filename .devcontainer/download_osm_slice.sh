@@ -6,10 +6,10 @@ set -e
 # E.g. from https://geobounds.com/
 
 # Bounding box coordinates (format: min_lon,min_lat,max_lon,max_lat)
-MIN_LON=-89.859177
-MIN_LAT=42.715939
-MAX_LON=-88.696754
-MAX_LAT=43.377857
+MIN_LON=132.38
+MIN_LAT=34.32
+MAX_LON=132.52
+MAX_LAT=34.45
 
 OUTPUT_FILE="/data/sources/workshop.osm.pbf"
 mkdir -p "$(dirname "${OUTPUT_FILE}")"
